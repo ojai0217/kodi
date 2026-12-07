@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="plugin.video.seonah.player" name="선아 플레이어" version="5.2.0" provider-name="Sungho">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="addon.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" start="login"/>
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <summary lang="en">선아 플레이어</summary>
+        <description lang="en">선아 플레이어 v5 by Sungho — tvchacha</description>
+        <license>GNU General Public License, v2</license>
+        <language></language>
+        <assets>
+            <icon>resources/icon.png</icon>
+        </assets>
+    </extension>
+</addon>
+<addon id="repository.seonah" name="선아 저장소" version="1.0.0" provider-name="Sungho">
+    <extension point="xbmc.addon.repository" name="선아 저장소">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/ojai0217/kodi/master/repo/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/ojai0217/kodi/master/repo/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/ojai0217/kodi/master/repo/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">선아 플레이어 저장소</summary>
+        <description lang="en">선아 플레이어 자동 업데이트용 Kodi 저장소</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
+</addons>
